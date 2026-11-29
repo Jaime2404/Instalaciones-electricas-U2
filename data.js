@@ -131,7 +131,6 @@ var COURSE_DATA = {
           {
             heading: "1. Suministros, compensación de reactiva e iluminación",
             points: [
-Usa el código con precaución.
 "Compensación del factor de potencia: Instalación de baterías de condensadores automáticas o fijas para reducir la energía reactiva inductiva, evitar penalizaciones tarifarias y liberar capacidad en transformadores y líneas.",
 "Iluminación comercial e industrial: Selección de luminarias según flujo luminoso (lúmenes), iluminancia (lux), índice de reproducción cromática (IRC/Ra) y grado de protección IP/IK."
 ]
